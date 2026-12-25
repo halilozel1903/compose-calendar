@@ -5,8 +5,8 @@
 <p align="center">
   <a href="https://github.com/halilozel1903/compose-calendar/actions/workflows/ci.yml"><img src="https://github.com/halilozel1903/compose-calendar/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://jitpack.io/#halilozel1903/compose-calendar"><img src="https://jitpack.io/v/halilozel1903/compose-calendar.svg" alt="JitPack"></a>
-  <img src="https://img.shields.io/badge/Kotlin-2.4-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin 2.4">
-  <img src="https://img.shields.io/badge/Jetpack%20Compose-BOM%202026.09-4285F4?logo=jetpackcompose&logoColor=white" alt="Jetpack Compose">
+  <img src="https://img.shields.io/badge/Kotlin-2.5-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin 2.5">
+  <img src="https://img.shields.io/badge/Jetpack%20Compose-BOM%202026.12-4285F4?logo=jetpackcompose&logoColor=white" alt="Jetpack Compose">
   <img src="https://img.shields.io/badge/minSdk-24-3DDC84?logo=android&logoColor=white" alt="minSdk 24">
   <img src="https://img.shields.io/badge/java.time-ready-0E6B60" alt="java.time">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT License"></a>
@@ -71,10 +71,10 @@ Then the dependency:
 
 ```kotlin
 dependencies {
-    implementation("com.github.halilozel1903.compose-calendar:compose-calendar:1.0.0")
+    implementation("com.github.halilozel1903.compose-calendar:compose-calendar:1.1.0")
 
     // Pure Kotlin logic only (month grids, selection, events, agenda):
-    // implementation("com.github.halilozel1903.compose-calendar:compose-calendar-core:1.0.0")
+    // implementation("com.github.halilozel1903.compose-calendar:compose-calendar-core:1.1.0")
 }
 ```
 
@@ -225,9 +225,20 @@ adb shell am start -n io.github.halilozel1903.calendar.sample/.MainActivity --es
 | `calendar` | Compose: `MonthCalendar`, `WeekCalendar`, `AgendaList`, `rememberCalendarState`, `CalendarDefaults`. Published as `compose-calendar` |
 | `sample` | Planner, a calendar app for phones and tablets, with screenshot scenes |
 
+## Requirements
+
+- Android with `minSdk` 24 or higher
+- `compileSdk` 37.1 or higher (Compose BOM 2026.12 asks for it)
+- For the pure Kotlin module: any JVM or Android project on Java 17
+- To build this repository: JDK 17 or newer and Android SDK 37.2; the Gradle wrapper downloads the rest
+
 ## Tech stack
 
-Kotlin 2.4 · AGP 9.4 with built-in Kotlin · Gradle 9.6 · Jetpack Compose (BOM 2026.09) · `HorizontalPager` · `LazyColumn` sticky headers · Material 3 · `java.time` · JUnit · GitHub Actions with Android emulators
+Kotlin 2.5 · AGP 9.5 with built-in Kotlin · Gradle 9.9 · Jetpack Compose (BOM 2026.12) · `HorizontalPager` · `LazyColumn` sticky headers · Material 3 · `java.time` · JUnit · GitHub Actions with Android emulators
+
+## Contributing
+
+Issues and pull requests are welcome. Please run `./gradlew test` before opening a PR.
 
 ## License
 
